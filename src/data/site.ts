@@ -16,11 +16,14 @@ export const site = {
   },
 
   /**
-   * Ссылка на папку Google Drive с документами. Пример:
-   * documentsUrl: "https://drive.google.com/drive/folders/XXXXXXXX",
-   * Пока здесь null, кнопка «Құжаттарды қарау» на сайте не показывается.
+   * Ссылка на папку Google Drive с документами.
+   * Кнопка «Құжаттарды қарау» открывает её в новой вкладке.
+   * Если указать null, вместо кнопки будет показан звонок.
    */
-  documentsUrl: null as string | null,
+  documentsUrl:
+    "https://drive.google.com/drive/folders/1zltzDKIID8huhu946EVrDoB5FUVtyJcs" as
+      | string
+      | null,
 
   /**
    * Отдельный номер WhatsApp только цифрами. Пример: whatsappNumber: "77001234567".
