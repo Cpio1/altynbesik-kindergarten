@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   robots: { index: false, follow: true },
 };
 
-/** Статическая мобильная сборка главной: proxy.ts отдаёт её телефонам по адресу «/». */
+/** Статическая мобильная сборка главной. На «/» нужную версию выбирает SiteExperience по ширине экрана. */
 export default function MobileHomePage() {
   return <SiteExperience initialVariant="mobile" media={getSiteMedia()} />;
 }

@@ -1,11 +1,14 @@
 import type { NextConfig } from "next";
 
+/**
+ * Сайт публикуется на GitHub Pages как статический экспорт (папка out).
+ * Собственный домен altinbesikfz.edu.kz, поэтому basePath не нужен.
+ * Сервера нет, поэтому оптимизация изображений Next.js отключена.
+ */
 const nextConfig: NextConfig = {
-  poweredByHeader: false,
+  output: "export",
   images: {
-    formats: ["image/avif", "image/webp"],
-    deviceSizes: [360, 640, 828, 1080, 1440, 1920],
-    imageSizes: [96, 200, 320, 480],
+    unoptimized: true,
   },
 };
 

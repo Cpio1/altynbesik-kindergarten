@@ -1,9 +1,7 @@
 name: Altynbesik CI
 
+# Проверка pull request. При push в main те же проверки выполняет deploy.yml перед публикацией.
 on:
-  push:
-    branches:
-      - main
   pull_request:
     branches:
       - main
